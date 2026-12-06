@@ -66,8 +66,7 @@ modules:
     repos:
       cleanup: true
       files:
-        - repos: https://pkgs.tailscale.com/stable/fedora/tailscale.repo
-        
+        - https://pkgs.tailscale.com/stable/fedora/tailscale.repo
     install:
       packages:
         - repos: tailscale
