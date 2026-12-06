@@ -31,7 +31,6 @@ modules:
         - pavucontrol
         - helvum
 
-        - bluez
         - bluez-tools
         - blueman
 
