@@ -63,10 +63,10 @@ modules:
         destination: /usr
   - type: initramfs
   - type: dnf
-    repos:
-      - https://pkgs.tailscale.com/stable/fedora/tailscale.repo
     install:
       packages:
-        - tailscale
+        - repos: https://pkgs.tailscale.com/stable/fedora/tailscale.repo
+          packages:
+            - tailscale
 
   - type: justfiles
