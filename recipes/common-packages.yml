@@ -62,10 +62,11 @@ modules:
       - source: system/usr
         destination: /usr
   - type: initramfs
-  - type: rpm-ostree
+  - type: dnf
     repos:
       - https://pkgs.tailscale.com/stable/fedora/tailscale.repo
     install:
-      - tailscale
+      packages:
+        - tailscale
 
   - type: justfiles
