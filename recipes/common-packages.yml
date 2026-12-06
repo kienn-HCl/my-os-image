@@ -63,9 +63,14 @@ modules:
         destination: /usr
   - type: initramfs
   - type: dnf
+    repos:
+      cleanup: true
+      files:
+        - repos: https://pkgs.tailscale.com/stable/fedora/tailscale.repo
+        
     install:
       packages:
-        - repos: https://pkgs.tailscale.com/stable/fedora/tailscale.repo
+        - repos: tailscale
           packages:
             - tailscale
 
