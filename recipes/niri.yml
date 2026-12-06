@@ -1,13 +1,8 @@
 modules:
-  - type: rpm-ostree
-    replace:
-      - from-repo: https://copr.fedorainfracloud.org/coprs/yalter/niri/repo/fedora-%OS_VERSION%/yalter-niri-fedora-%OS_VERSION%.repo
-        packages:
-          - niri
-    # repos:
-    #   - https://copr.fedorainfracloud.org/coprs/yalter/niri/repo/fedora-%OS_VERSION%/yalter-niri-fedora-%OS_VERSION%.repo
-    # install:
-    #   - niri
+  - type: dnf
+    install:
+      packages:
+        - niri
   - type: files
     files:
       - source: system/niri
