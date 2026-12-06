@@ -1,57 +1,57 @@
 modules:
-  - type: rpm-ostree
+  - type: dnf
     install:
-      - vim
-      - foot
-      - zsh
-      - neovim
-      - python3-neovim
-      - imv
-      - perf
-      - clang
-      - screen
-      - arp-scan
+      packages:
+        - vim
+        - foot
+        - zsh
+        - neovim
+        - python3-neovim
+        - imv
+        - perf
+        - clang
+        - screen
+        - arp-scan
 
-      - thunar
-      - thunar-volman
-      - thunar-vcs-plugin
-      - thunar-archive-plugin
-      - thunar-media-tags-plugin
-      - gvfs
-      - gvfs-client
-      - gvfs-fuse
-      - gvfs-mtp
-      - gvfs-nfs
-      - gvfs-mtp
-      - xdg-desktop-portal-wlr
+        - thunar
+        - thunar-volman
+        - thunar-vcs-plugin
+        - thunar-archive-plugin
+        - thunar-media-tags-plugin
+        - gvfs
+        - gvfs-client
+        - gvfs-fuse
+        - gvfs-nfs
+        - gvfs-mtp
+        - xdg-desktop-portal-wlr
 
-      - pipewire
-      - pamixer
-      - pulseaudio-utils
-      - pavucontrol
-      - helvum
+        - pipewire
+        - pamixer
+        - pulseaudio-utils
+        - pavucontrol
+        - helvum
 
-      - bluez
-      - bluez-tools
-      - blueman
+        - bluez
+        - bluez-tools
+        - blueman
 
-      - network-manager-applet
-      - NetworkManager-openvpn
-      - NetworkManager-openconnect
-      - firewall-config
+        - network-manager-applet
+        - NetworkManager-openvpn
+        - NetworkManager-openconnect
+        - firewall-config
 
-      - fcitx5
-      - fcitx5-autostart
-      - fcitx5-mozc
-      - fcitx5-configtool
-      - fcitx5-gtk
-      - fcitx5-qt
+        - fcitx5
+        - fcitx5-autostart
+        - fcitx5-mozc
+        - fcitx5-configtool
+        - fcitx5-gtk
+        - fcitx5-qt
 
-      - waybar
-      # - lxqt-policykit
-      - xfce-polkit
-      - efivar
-      - sddm
+        - waybar
+        # - lxqt-policykit
+        - xfce-polkit
+        - efivar
+        - sddm
     # remove:
     #   - firefox
     #   - firefox-langpacks
